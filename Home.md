@@ -1,4 +1,28 @@
 Welcome to the DaggerTwo wiki!
+
+# Extras : 
+ ->> **Mutable & Immutable Objects in Java** : Mutable  objects have fields that can be change but immutable objects have no fields that can be changed after the object is created. Ex: 
+`class Mutable{
+  private int value;
+
+  public Mutable(int value) {
+     this.value = value;
+  }
+
+  getter and setter for value
+}
+
+class Immutable {
+  private final int value;
+
+  public Immutable(int value) {
+     this.value = value;
+  }
+
+  only getter
+}`
+
+
 # References : 
 1. https://blog.mindorks.com/introduction-to-dagger-2-using-dependency-injection-in-android-part-1-223289c2a01b
 2. https://medium.com/@iammert/new-android-injector-with-dagger-2-part-1-8baa60152abe
