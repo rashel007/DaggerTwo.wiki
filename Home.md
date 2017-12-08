@@ -2,25 +2,26 @@ Welcome to the DaggerTwo wiki!
 
 # Extras : 
  ->> **Mutable & Immutable Objects in Java** : Mutable  objects have fields that can be change but immutable objects have no fields that can be changed after the object is created. Ex: 
-`class Mutable{
-  private int value;
 
-  public Mutable(int value) {
-     this.value = value;
-  }
+`class Mutable{`
+  `private int value;`
 
-  getter and setter for value
-}
+  `public Mutable(int value) {`
+     `this.value = value;`
+  `}`
 
-class Immutable {
-  private final int value;
+  `getter and setter for value`
+`}`
 
-  public Immutable(int value) {
-     this.value = value;
-  }
+`class Immutable {`
+  `private final int value;`
 
-  only getter
-}`
+  `public Immutable(int value) {`
+     `this.value = value;`
+  `}`
+
+  `only getter`
+`}`
 
 
 # References : 
