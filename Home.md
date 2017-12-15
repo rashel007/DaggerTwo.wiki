@@ -1,6 +1,18 @@
 Welcome to the DaggerTwo wiki!
 
-# Extras : 
+# **Dagger 2 ( Annotation summary) :** 
+1. _@Module_ : Used on classes which contains methods annotated with _@Provides_.
+
+2. _@Provides_ : Can be used on methods in classes annotated with _@Module_ and is used for methods which provides objects for dependencies injection.
+
+3. _@Singleton_ : Single instance of this provided object is created and shared.
+
+4. _@Component_ : Used on an interface. This interface is used by Dagger 2 to generate code which uses the modules to fulfill the requested dependencies.
+
+
+
+
+# **Extras : **
  ->> **Mutable & Immutable Objects in Java** : Mutable  objects have fields that can be changed but immutable objects have no fields that can be changed after the object is created. Ex: 
 
 `class Mutable{`
