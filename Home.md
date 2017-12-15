@@ -30,3 +30,4 @@ Welcome to the DaggerTwo wiki!
 3. https://www.raywenderlich.com/146804/dependency-injection-dagger-2
 4. https://google.github.io/dagger/users-guide
 5. [What is DI](https://www.techyourchance.com/dependency-injection-android/)
+6. https://medium.com/@iammert/annotation-processing-dont-repeat-yourself-generate-your-code-8425e60c6657
